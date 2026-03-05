@@ -1,6 +1,6 @@
 # Olá, eu sou o Davi! 👋
 
-Analista de Suporte em Integrações na Ikatec e graduando em Sistemas de Banco de Dados pela Fatec Bauru.
+Analista de Suporte em Integrações na Ikatec e graduando em Banco de Dados pela Fatec Bauru.
 
 ### 🛠 No que eu trabalho:
 * **Automações:** Desenvolvimento de bots e scripts para otimização de processos.
