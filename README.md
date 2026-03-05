@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Davi! 👋
 
-<!--
-**davi-galvani/davi-galvani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de Suporte em Integrações na Ikatec e graduando em Sistemas de Banco de Dados pela Fatec Bauru.
 
-Here are some ideas to get you started:
+### 🛠 No que eu trabalho:
+* **Automações:** Desenvolvimento de bots e scripts para otimização de processos.
+* **Banco de Dados:** Modelagem, consultas e gestão de dados.
+* **Integrações:** Conectando sistemas e garantindo o fluxo de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Principais Tecnologias:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=sqlite&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+📫 **Como me encontrar:** [LinkedIn](https://www.linkedin.com/in/davi-ballielo-galvani/) | [E-mail](davibgalvani@gmail.com)
