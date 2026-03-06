@@ -1,16 +1,16 @@
-# Olá, eu sou o Davi! 👋
+# Hi, I'm Davi! 👋
 
-Analista de Suporte em Integrações na Ikatec e graduando em Banco de Dados pela Fatec Bauru.
+Integration Support Analyst at Ikatec and Database Systems student at Fatec Bauru.
 
-### 🛠 No que eu trabalho:
-* **Automações:** Desenvolvimento de bots e scripts para otimização de processos.
-* **Banco de Dados:** Modelagem, consultas e gestão de dados.
-* **Integrações:** Conectando sistemas e garantindo o fluxo de dados.
+### 🛠 What I work with:
+* **Automations:** Developing bots and scripts for process optimization.
+* **Databases:** Modeling, querying, and data management.
+* **Integrations:** Connecting systems and ensuring data flow.
 
-### 🚀 Principais Tecnologias:
+### 🚀 Main Technologies:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![SQL](https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
-📫 **Como me encontrar:** [LinkedIn](https://www.linkedin.com/in/davi-ballielo-galvani/) | [E-mail](davibgalvani@gmail.com)
+📫 **How to find me:** [LinkedIn](https://www.linkedin.com/in/davi-ballielo-galvani/) | [E-mail](davibgalvani@gmail.com)
