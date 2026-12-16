@@ -2,7 +2,7 @@
 
 **Automation & Integrations | Python, n8n, SQL, Docker & REST APIs**
 
-Currently working in SaaS operations at **Yandeh** (São Paulo, Brazil) and studying **Database Technology at UNINTER**. I turn repetitive operational bottlenecks into reliable, production-ready automations—combining n8n orchestration with Python scripting, SQL diagnostics, and API integrations.
+Currently working in SaaS operations at **Yandeh** (São Paulo, Brazil) and studying **Database Technology at UNINTER**. I turn repetitive operational bottlenecks into reliable, production-ready automations, combining n8n orchestration with Python scripting, SQL diagnostics, and API integrations.
 
 ---
 
